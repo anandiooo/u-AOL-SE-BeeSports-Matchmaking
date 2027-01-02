@@ -1,8 +1,8 @@
 # BeeSports
 
-A sports matchmaking app for BINUS students. Create or join a lobby, find people to play with nearby, and keep track of your matches.
+A sports matchmaking app for university students. Create or join a lobby, find people to play with nearby, and keep track of your matches.
 
-Final project (AOL) for Software Engineering at BINUS University.
+Final project for Software Engineering.
 
 > **Status:** the full app is on the [`dio-testbuild`](../../tree/dio-testbuild) branch. `main` only has the starter code.
 
