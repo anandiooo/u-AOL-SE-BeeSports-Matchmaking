@@ -1,5 +1,5 @@
 name: beesports
-description: "A sports matchmaking application for BINUS students."
+description: "A sports matchmaking application for university students."
 publish_to: "none"
 version: 1.0.0+1
 
@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # Epic 1: Auth (Microsoft/BINUS SSO)
+  # Epic 1: Auth (Microsoft campus SSO)
   aad_oauth: ^0.4.0
 
   # Epic 4 & 7: State Management & Logic
